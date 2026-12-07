@@ -4,7 +4,7 @@
  * Plugin Name:     Mai Notices
  * Plugin URI:      https://bizbudding.com/products/mai-notices/
  * Description:     Custom block for callout notices in your content.
- * Version:         1.3.4
+ * Version:         1.3.5
  * Requires PHP:    8.1
  *
  * Author:          BizBudding
@@ -93,7 +93,7 @@ final class Mai_Notices_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_NOTICES_VERSION' ) ) {
-			define( 'MAI_NOTICES_VERSION', '1.3.4' );
+			define( 'MAI_NOTICES_VERSION', '1.3.5' );
 		}
 
 		// Plugin Folder Path.
