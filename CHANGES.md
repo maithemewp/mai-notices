@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.5 (12/6/26)
+* Changed: Requires PHP 8.1 or newer.
+* Changed: Updated the plugin updater to version 6.0.
+* Fixed: Notices use Mai Engine's content processing when it is active, and block content no longer gets extra paragraph tags.
+* Fixed: [Performance] Images added by shortcodes in a notice were missing lazy loading and responsive image attributes.
+
 ## 1.3.4 (5/27/26)
 * Changed: Updated the updater for PHP 8.4 support.
 
