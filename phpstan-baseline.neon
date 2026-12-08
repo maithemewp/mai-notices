@@ -1,0 +1,31 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Function get_field not found\.$#'
+			identifier: function.notFound
+			count: 6
+			path: blocks/mai-notice/block.php
+
+		-
+			message: '#^Function genesis_markup not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-notice.php
+
+		-
+			message: '#^Function mai_get_svg_icon not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-notice.php
+
+		-
+			message: '#^Constant MAI_NOTICES_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 3
+			path: mai-notices.php
+
+		-
+			message: '#^Static property Mai_Notices_Plugin\:\:\$instance \(Mai_Notices_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-notices.php
