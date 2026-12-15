@@ -6,6 +6,7 @@
  * Description:     Custom block for callout notices in your content.
  * Version:         1.3.5
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
