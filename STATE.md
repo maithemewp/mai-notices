@@ -1,13 +1,13 @@
 # State
-Updated: 2026-12-08 by Claude (Opus 5.5)
+Updated: 2026-12-30 by Claude (Opus 5.6)
 
 ## Now
 
-1.3.5 is released (PUC 6.0, Requires PHP 8.1). `develop` carries the fleet "current and consistent" pass: PHPStan at level 5 with a day-one baseline (12 errors), `config.platform.php` pinned to `Requires PHP` 8.1, the fleet exclusion list in `.distignore` and `.gitattributes`, the shared PHPStan workflow, and `mai-sites.json` gitignored.
+1.3.6 is the PHP guard release (`php-guard.php`, minimum PHP 8.1). It also ships the fleet "current and consistent" pass: PHPStan at level 5 with a day-one baseline (12 errors), `config.platform.php` pinned to `Requires PHP` 8.1, the fleet exclusion list in `.distignore` and `.gitattributes`, the shared PHPStan workflow, and `mai-sites.json` gitignored.
 
 ## Next
 
-- Patch re-release with the new exclusions (fleet plan decision 4B), when Mike approves it.
+Nothing planned.
 
 ## Blocked / waiting on
 
