@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.3.6 (12/30/26)
+* Fixed: On PHP older than 8.1 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
+
 ## 1.3.5 (12/6/26)
 * Changed: Requires PHP 8.1 or newer.
 * Changed: Updated the plugin updater to version 6.0.
